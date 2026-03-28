@@ -134,3 +134,12 @@ enum BookingStatus {
   PAID
   CANCELLED
 }
+
+model scraperSource {
+  id             String   @id @default(cuid())
+  name           String
+  status         String
+  failedAttempts Int
+  lastSync       DateTime?
+  createdAt      DateTime @default(now())
+}

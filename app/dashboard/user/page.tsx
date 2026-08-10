@@ -547,14 +547,7 @@ export default function Page() {
 
               {/* Right: Smart Picks + Search */}
               <div className="flex items-center gap-3">
-                <button
-                  onClick={() => setShowSmartPicks(true)}
-                  disabled={loading}
-                  className="flex items-center gap-2 px-5 py-3 rounded-2xl text-sm font-semibold transition-all border bg-gradient-to-r from-indigo-600/20 via-purple-600/20 to-pink-600/20 text-purple-300 border-purple-500/30 hover:from-indigo-600/30 hover:via-purple-600/30 hover:to-pink-600/30 disabled:opacity-50"
-                >
-                  <Brain className="h-4 w-4" />
-                  Smart Picks
-                </button>
+                
 
                 <div className="relative max-w-xs hidden md:block">
                   <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
